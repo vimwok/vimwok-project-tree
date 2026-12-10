@@ -1,4 +1,4 @@
-# Project tree
+# vimwok-project-tree
 
 A floating file browser that opens and renames files without losing their buffer contents.
 
@@ -6,7 +6,7 @@ A floating file browser that opens and renames files without losing their buffer
 require("nvim_project_tree").setup()
 ```
 
-The native backend uses nvim-editor-core and nvim-picker. Use `ProjectTree` or `require("nvim_project_tree").open()`. The optional `backend = "nvim-tree"` uses nvim-tree.lua on the runtime path.
+The native backend uses vimwok-editor-core and vimwok-picker. Use `ProjectTree` or `require("nvim_project_tree").open()`. The optional `backend = "nvim-tree"` uses nvim-tree.lua on the runtime path.
 
 <!-- package-keys -->
 ## Developer profile shortcuts
